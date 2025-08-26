@@ -1,0 +1,57 @@
+/.idea/
+/*.pyc
+/__pycache__/
+/*.pyo
+/.mypy_cache/
+/.pytest_cache/
+/.coverage
+/.hypothesis/
+/.tox/
+/.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+.env/
+.env.*     
+*.venv/
+/.venv/
+
+# Django
+*.log
+*.pot
+*.pyc
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+static/
+local_settings.py
+
+# IDEs / editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Pre-commit hooks (no subir si no querés)
+.pre-commit-config.yaml
+
+# Distribución / empaquetado
+*.egg-info/
+dist/
+build/
+
+# Mac / Linux / Windows
+.DS_Store
+Thumbs.db
+
+# Coverage / Testing
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
